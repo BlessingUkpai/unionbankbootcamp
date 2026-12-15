@@ -3,7 +3,7 @@ import { useSearchParams } from "react-router";
 
 // ---- Edit this data for your cohort ----
 const VERSION = "v2";
-const COHORT = { name: "2026 cohort 2", location: "Lagos Training Centre" };
+const COHORT = { name: "2026 cohort 1", location: "Lagos Training Centre" };
 const CURRENT_WEEK = 2;
 const MODULES: string[] = [
   "Project Management",
